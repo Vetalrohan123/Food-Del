@@ -7,6 +7,11 @@ import PlaceOrder from './pages/PlaceOrder/PlaceOrder'
 import Footer from './components/Footer/Footer'
 import LoginPopup from './components/LoginPopup/LoginPopup';
 
+
+// CodeGuard AI test change
+const testMessage = "Testing CodeGuard AI";
+console.log(testMessage);
+
 const App = () => {
 
 const [showLogin,setShowLogin] = useState(false)
